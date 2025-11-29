@@ -1,0 +1,10 @@
+<!-- 예제 2.1 첫 번째 웹 앱을 위한 스프링 시큐리티 종속성 -->
+
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-web</artifactId>
+</dependency>
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-security</artifactId>
+</dependency>
