@@ -1,0 +1,7 @@
+-- 예제 3.17 authorities 테이블을 생성하는 SQL 쿼리
+
+CREATE TABLE IF NOT EXISTS `spring`.`authorities` (
+    `id` INT NOT NULL AUTO_INCREMENT,
+    `username` VARCHAR(45) NOT NULL,
+    `authority` VARCHAR(45) NOT NULL,
+    PRIMARY KEY (`id`));
