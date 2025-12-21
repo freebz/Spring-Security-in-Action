@@ -1,0 +1,15 @@
+// 예제 15.11 권한 부여 서버가 발행한 JWT의 본문에 포함된 기본 세부 정보
+
+{
+    "user_name": "john",
+    "scope": [
+        "read"
+    ],
+    "generatedInZone": "Europe/Bucharest",
+    "exp": 1582591525,
+    "authorities": [
+        "read"
+    ],
+    "jti": "0c39ace4-4991-40a2-80ad-c9fdeb14f9ec",
+    "client_id": "client"
+}
